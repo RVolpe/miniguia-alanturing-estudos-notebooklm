@@ -32,4 +32,5 @@ Conjunto de prompts:
 - O que foi a placa diagonal sugerida por Welchman?
 - Explique o problema da parada e seus limites lógicos.
   
-  
+URL do trabalho no NotebookLM -> https://notebooklm.google.com/notebook/8f8fa13c-21f2-40b8-9691-7ae79a2a7691
+
